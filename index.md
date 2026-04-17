@@ -1,122 +1,64 @@
-# Privacy Policy
+Privacy Policy for Sky Academy
+Last updated: April 17, 2026
 
-**Last updated:** 2026-04-17
+This Privacy Policy applies to the mobile application Sky Academy (“we”, “our”, or “us”). We are committed to protecting your privacy and ensuring that your personal information is handled in a safe and responsible manner.
 
-This Privacy Policy applies to the mobile application **[APP NAME]** (“we”, “our”, or “us”).
+1. Information We Collect
+We may collect the following types of information to provide and improve our educational services:
 
-We are committed to protecting your privacy and ensuring that your personal information is handled in a safe and responsible manner.
+1.1 Personal Information
+Account Data: Name, email address, and phone number used for authentication and account management.
 
----
+Financial Information: Since we use external payment methods (e.g., Vodafone Cash, Fawry, InstaPay), we may collect transaction identifiers or screenshots provided by you to verify your subscription and grant access to courses.
 
-## 1. Information We Collect
+1.2 Device Information
+Device model, operating system version, and unique device identifiers to ensure app compatibility and security.
 
-We may collect the following types of information depending on how you use the application:
+IP address for security and regional service optimization.
 
-### 1.1 Personal Information
-- Name
-- Email address
-- Phone number (if required for authentication or account creation)
+1.3 Usage Data
+App interactions (lessons viewed, quizzes taken, buttons clicked).
 
-### 1.2 Device Information
-- Device model and manufacturer
-- Operating system version
-- Unique device identifiers (if applicable)
-- IP address
+Crash logs and performance data via Google Firebase to fix technical issues.
 
-### 1.3 Usage Data
-- App interactions (screens visited, buttons clicked)
-- Crash logs and performance data
-- Session duration and usage frequency
-
-### 1.4 User-Provided Content
-- Any data, files, or content you upload or submit within the application
-
----
-
-## 2. How We Use Your Information
-
+2. How We Use Your Information
 We use collected data for the following purposes:
 
-- To operate and maintain the application
-- To improve performance and user experience
-- To detect, prevent, and fix technical issues
-- To provide customer support
-- To analyze usage trends and optimize features
-- To ensure security and prevent fraud
+Core Functionality: To manage your student account and provide access to educational content.
 
----
+Payment Verification: To verify manual transfers made via third-party providers.
 
-## 3. Data Storage and Security
+Communication: To send important updates regarding your courses or technical support.
 
-We store data using secure cloud services and industry-standard security measures.
+Security: To prevent unauthorized access and ensure a safe learning environment.
 
-However, no method of transmission over the internet or electronic storage is 100% secure. While we strive to protect your data, we cannot guarantee absolute security.
+3. Data Storage and Security
+We use industry-standard security measures, including encryption in transit, to protect your data. Your information is stored using secure cloud services (such as Google Firebase). While we strive to use commercially acceptable means to protect your personal information, we cannot guarantee its absolute security.
 
----
+4. Third-Party Services
+To provide a seamless experience, we integrate with:
 
-## 4. Third-Party Services
+Google Firebase: For authentication, database management, and analytics.
 
-The application may use third-party services, including but not limited to:
+Google Play Services: For core Android functionality.
 
-- Google Firebase (Authentication, Firestore, Analytics, Crashlytics)
-- Google Play Services
-- Analytics tools
-- Cloud hosting providers
+External Payment Providers: While payments happen outside the app (e.g., Vodafone Cash), we process verification data you provide within the app.
 
-These third-party services may collect and process data according to their own privacy policies.
+5. Data Retention and Deletion
+We retain your data only for as long as your account is active or as needed to provide you with our services.
 
----
+Account Deletion: You have the right to delete your account and associated data at any time. You can do this directly through the app settings or by visiting our dedicated deletion page:
+🔗 https://sky.jesoorlms.com/student/settings
 
-## 5. Sharing of Information
+6. Children’s Privacy
+Sky Academy is an educational platform. We do not knowingly collect personal data from children under the age of 13 without parental/guardian consent. If we discover that a child under 13 has provided us with personal data, we will delete it immediately from our servers.
 
-We do not sell, rent, or trade your personal information.
+7. Changes to This Policy
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the “Last updated” date.
 
-We may share information only in the following cases:
+8. Contact Us
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us:
 
-- With service providers who assist in app operation
-- To comply with legal obligations
-- To protect our rights, users, or security of the application
+Email: shawkyalbana@gmail.com
 
----
-
-## 6. Data Retention
-
-We retain your data only for as long as necessary to provide the application services or as required by law.
-
-You may request deletion of your data at any time by contacting us.
-
----
-
-## 7. Your Rights
-
-Depending on your location, you may have the following rights:
-
-- Access your personal data
-- Request correction of inaccurate data
-- Request deletion of your data
-- Withdraw consent where applicable
-
----
-
-## 8. Children’s Privacy
-
-This application is not intended for children under the age of 13 (or equivalent minimum age in your jurisdiction).
-
-We do not knowingly collect personal data from children. If we become aware that such data has been collected, we will take steps to delete it.
-
----
-
-## 9. Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time.
-
-Any changes will be posted within the application or updated on this page with a revised “Last updated” date.
-
----
-
-## 10. Contact Us
-
-If you have any questions about this Privacy Policy, you can contact us at:
-
-📧 Email: shawkyalbana@gmail.com  
-🌐 Website: https://sky.jesoorlms.com
+Official Website: https://sky.jesoorlms.com
